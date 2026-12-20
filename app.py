@@ -105,7 +105,7 @@ MASCOT = f"""
 st.markdown(f"""
 <div class="hero">{MASCOT}
   <div><h1>Segmentasi Pelanggan Mall</h1>
-  <p>Pelanggan mall dikelompokkan berdasarkan usia, pendapatan, dan kebiasaan belanjanya. Proyek akhir Data Mining and Visualization.</p><p class="by">Proyek akhir DMV oleh Fahrima Novania Renata</p></div>
+  <p>Pelanggan mall dikelompokkan berdasarkan usia, pendapatan, dan kebiasaan belanjanya.</p><p class="by">Proyek akhir Data Mining and Visualization oleh Fahrima🫪, Novania🤗, dan Renata🐻</p></div>
 </div>""", unsafe_allow_html=True)
 
 
